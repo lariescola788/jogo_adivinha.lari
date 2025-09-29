@@ -1,0 +1,132 @@
+/* ======= RESET BÁSICO ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* ======= ESTILO GERAL ======= */
+body {
+  background: url("https://i.pinimg.com/736x/90/06/c0/9006c056f59a2fbd4cc971ee6046e510.jpg") no-repeat center center fixed;
+  background-size: cover;
+  color: #ff69b4; /* textos em rosa */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ======= CONTAINER ======= */
+.box {
+  background: rgba(0, 0, 0, 0.6); /* efeito de vidro escuro sobre a imagem */
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  animation: fadeIn 1s ease;
+}
+
+/* ======= TÍTULO ======= */
+h1 {
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ff69b4; /* rosa */
+}
+
+/* ======= INPUT ======= */
+input[type="number"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  outline: none;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+input[type="number"]:focus {
+  box-shadow: 0 0 10px #ff69b488; /* rosa suave */
+}
+
+/* ======= BOTÕES ======= */
+button {
+  background: #ffffff;
+  color: #ff69b4; /* texto rosa */
+  border: none;
+  padding: 12px 20px;
+  margin: 8px 5px;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: #ff69b4; /* fundo rosa */
+  color: #fff; /* texto branco no hover */
+  transform: scale(1.05);
+}
+
+/* ======= TEXTOS ======= */
+#numTentativa,
+#output {
+  margin-top: 15px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffb6c1; /* rosa claro */
+}
+
+/* ======= ANIMAÇÃO ======= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======= RESPONSIVIDADE ======= */
+@media (max-width: 768px) {
+  .box {
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  button {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.2rem;
+  }
+
+  input[type="number"] {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
